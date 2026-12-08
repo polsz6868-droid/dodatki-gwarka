@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Dodatki Gwarka
 // @namespace    dodatki-gwarka
-// @version      3.2
+// @version      3.3
 // @description  Zestaw dodatków do Margonem. Przycisk „G” w grze otwiera ustawienia. Dodatki aktualizują się same.
 // @author       Gwarek
 // @match        *://*.margonem.pl/*
@@ -20,6 +20,8 @@
 // @connect      cdn.jsdelivr.net
 // @connect      public-api.margonem.pl
 // @connect      public-api.margonem.com
+// @connect      script.google.com
+// @connect      script.googleusercontent.com
 // @updateURL    https://raw.githubusercontent.com/polsz6868-droid/dodatki-gwarka/main/dodatki-gwarka.user.js
 // @downloadURL  https://raw.githubusercontent.com/polsz6868-droid/dodatki-gwarka/main/dodatki-gwarka.user.js
 // @run-at       document-start
